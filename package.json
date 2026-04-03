@@ -1,0 +1,22 @@
+{
+    "name": "ia-map",
+    "version": "2.0.0",
+    "description": "인사관리 시스템 맵 시각화 React 컴포넌트",
+    "main": "src/ia-map_ver2.jsx",
+    "scripts": {
+      "start": "react-scripts start",
+      "build": "react-scripts build",
+      "test": "react-scripts test",
+      "eject": "react-scripts eject"
+    },
+    "dependencies": {
+      "react": "^18.0.0",
+      "react-dom": "^18.0.0"
+    },
+    "devDependencies": {
+      "react-scripts": "5.0.0"
+    },
+    "keywords": ["react", "hr", "system", "map"],
+    "author": "Your Name",
+    "license": "MIT"
+  }

@@ -1,0 +1,10 @@
+$gitignore = @"
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+"@
+
+$gitignore | Out-File -Encoding UTF8 ".gitignore"
